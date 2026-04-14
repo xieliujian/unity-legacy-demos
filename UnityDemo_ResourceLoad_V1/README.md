@@ -1,9 +1,10 @@
+[← 返回上一级 README](../README.md)
 
 # Unity资源加载第一版
 
 ## Demo示例
 
-![github](https://github.com/xieliujian/UnityDemo_ResourceLoad_V1/blob/main/Video/1.png?raw=true)
+![Demo 示例](Video/1.png)
 
 ## 代码信息
 
@@ -132,3 +133,5 @@ static void AddAssetBundleBuild(string assetBundleName, string[] assetNames, str
 BuildPipeline.BuildAssetBundles(resPath, m_BundleBuildList.ToArray(), BuildAssetBundleOptions.None, target);
 
 ```
+
+[← 返回上一级 README](../README.md)
